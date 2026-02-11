@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Heritage | Luxury Banquet Alipur</title>
+    <style>
+        :root { --gold: #D4AF37; --dark: #1a1a1a; --light: #f9f9f9; }
+        body { font-family: 'Times New Roman', serif; margin: 0; color: var(--dark); background: var(--light); }
+        header { background: white; padding: 20px; text-align: center; border-bottom: 3px solid var(--gold); }
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80'); 
+                height: 80vh; background-size: cover; background-position: center; display: flex; flex-direction: column; 
+                justify-content: center; align-items: center; color: white; text-align: center; }
+        .hero h1 { font-size: 4rem; margin: 0; letter-spacing: 5px; }
+        .hero p { font-size: 1.5rem; margin-top: 10px; }
+        .stats { display: flex; justify-content: space-around; padding: 40px; background: white; margin-top: -50px; width: 80%; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .stat-item h3 { color: var(--gold); font-size: 2rem; margin: 0; }
+        .content { padding: 60px 10%; text-align: center; }
+        .btn { background: var(--gold); color: white; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; display: inline-block; margin-top: 20px; }
+        .contact-info { background: var(--dark); color: white; padding: 40px 10%; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        footer { background: black; color: gray; text-align: center; padding: 20px; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div style="font-size: 2.5rem; font-weight: bold; color: var(--gold);">ROYAL HERITAGE</div>
+    <p>16/32, Bakhtawarpur Main Road, Alipur, Delhi - 110036</p>
+</header>
+
+<section class="hero">
+    <h1>Experience Grandeur</h1>
+    <p>Fully AC | Cinematic Night Lighting | Pure Elegance</p>
+    <a href="https://wa.me/919213092319" class="btn">BOOK YOUR EVENT</a>
+</section>
+
+<center>
+    <section class="stats">
+        <div class="stat-item"><h3>1100</h3><p>Guest Hall</p></div>
+        <div class="stat-item"><h3>300</h3><p>Front Lawn</p></div>
+        <div class="stat-item"><h3>500</h3><p>Car Parking</p></div>
+        <div class="stat-item"><h3>100%</h3><p>Centralized AC</p></div>
+    </section>
+</center>
+
+<section class="content">
+    <h2 style="font-size: 2.5rem; color: var(--gold);">Pure Veg Speciality</h2>
+    <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto;">
+        At Royal Heritage, we celebrate traditions with our world-class 100% Pure Vegetarian gourmet kitchen. 
+        For mixed gatherings, we also offer a premium multi-cuisine menu with non-vegetarian selections prepared with utmost care.
+    </p>
+    <div style="margin-top: 40px;">
+        <a href="https://www.instagram.com/royalheritage.alipur" style="margin: 10px; color: var(--gold);">Instagram</a> | 
+        <a href="https://youtube.com/@royalheritage.alipur" style="margin: 10px; color: var(--gold);">YouTube</a>
+    </div>
+</section>
+
+<section class="contact-info">
+    <div>
+        <h3>Contact Us</h3>
+        <p>📞 9213092319, 9220552319</p>
+        <p>✉️ royalheritage001@gmail.com</p>
+    </div>
+    <div>
+        <h3>Visit Us</h3>
+        <p>16/32, Bakhtawarpur Main Road,<br>Alipur, Delhi - 110036</p>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 Royal Heritage Alipur. All Rights Reserved.
+</footer>
+
+</body>
+</html>
